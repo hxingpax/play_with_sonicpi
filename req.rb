@@ -20,53 +20,53 @@ RUN_N_DRUM1 = :run_n_drum1
 RUN_N_TAIL = :run_n_tail
 
 
-M_A = [:e5, :e5, nil, :e5, nil, :c5, :e5, nil,
-       :g5, nil, nil, nil, nil, nil, nil, nil]
+M_A = [:b4, :d5, :e5, nil, :b4, :d5, :e5, nil,
+       :b4, :d5, :e5, :d5, :b4, :a4, :b4, nil]
 NOTES_PB_A = 4 # notes per beat a
 BEATS_A = 4 # beats count a
 
-M_B0 = [:c5, nil, nil, :g4, nil, nil, :e4, nil,
-        nil, :a4, nil, :b4, nil, :Bb4, :a4, nil]
-M_B1 = [:g4, :e5, :g5]
-M_B2 = [:a5, nil, :f5, :g5,
-        nil, :e5, nil, :c5, :d5, :b4, nil, nil]
+M_B0 = [:e5, nil, :b4, :d5, :e5, nil, :b4, :d5,
+        :e5, :fs5, :e5, :d5, :b4, nil, :a4, nil]
+M_B1 = [:b4, :d5, :e5]
+M_B2 = [:fs5, :e5, :d5, :b4, :a4, :b4, :d5, :e5,
+        nil, nil, nil, nil]
 NOTES_PB_B0 = 4
 NOTES_PB_B1 = 3
 NOTES_PB_B2 = 4
 BEATS_B = 8
 
-M_C = [nil, nil, :g5, :fs5, :f5, :ds5, nil, :e5,
-       nil, :gs4, :a4, :c5, nil, :a4, :c5, :d5,
-       nil, nil, :g5, :fs5, :f5, :ds5, nil, :e5,
-       nil, :c6, nil, :c6, :c6, nil, nil, nil,
-       nil, nil, :g5, :fs5, :f5, :ds5, nil, :e5,
-       nil, :gs4, :a4, :c5, nil, :a4, :c5, :d5,
-       nil, nil, :ds5, nil, nil, :d5, nil, nil,
-       :c5, nil, nil, nil, nil, nil, nil, nil]
+M_C = [:c5, :d5, :e5, nil, :c5, :d5, :e5, nil,
+       :c5, :d5, :e5, :d5, :c5, :b4, :a4, nil,
+       :e5, nil, :c5, :d5, :e5, nil, :c5, :d5,
+       :e5, :fs5, :e5, :d5, :c5, nil, :b4, nil,
+       :c5, :d5, :e5, nil, :c5, :d5, :e5, nil,
+       :c5, :d5, :e5, :d5, :c5, :b4, :a4, nil,
+       :a4, :b4, :c5, nil, :b4, :c5, :d5, nil,
+       :c5, :d5, :e5, nil, :d5, nil, nil, nil]
 NOTES_PB_C = 4
 BEATS_C = 16
 
-M_D = [:c5, :c5, nil, :c5, nil, :c5, :d5, nil,
-       :e5, :c5, nil, :a4, :g4, nil, nil, nil,
-       :c5, :c5, nil, :c5, nil, :c5, :d5, :e5,
-       nil, nil, nil, nil, nil, nil, nil, nil,
-       :c5, :c5, nil, :c5, nil, :c5, :d5, nil,
-       :e5, :c5, nil, :a4, :g4, nil, nil, nil,
-       :e5, :e5, nil, :e5, nil, :c5, :e5, nil,
-       :g5, nil, nil, nil, nil, nil, nil, nil]
+M_D = [:a4, :b4, :c5, nil, :a4, :b4, :c5, nil,
+       :a4, :b4, :c5, :b4, :a4, :g4, :fs4, nil,
+       :d5, nil, :c5, :b4, :a4, nil, :g4, nil,
+       :fs4, :g4, :a4, nil, :b4, :c5, :d5, nil,
+       :e5, :fs5, :g5, nil, :fs5, :e5, :d5, nil,
+       :c5, :b4, :a4, nil, :g4, :fs4, :e4, nil,
+       :b4, :d5, :e5, nil, :b4, :d5, :e5, nil,
+       :b4, :d5, :e5, :fs5, :e5, :d5, :b4, nil]
 NOTES_PB_D = 4
 BEATS_D = 16
 
-M_E0 = [:e5, :c5, nil, :g4, nil, nil, :gs4, nil,
-        :a4, :f5, nil, :f5, :a4, nil, nil, nil]
-M_E1 = [:b4, :a5, :a5,
-        :a5, :g5, :f5]
-M_E2 = [:e5, :c5, nil, :a4, :g4, nil, nil, nil]
-M_E3 = [:e5, :c5, nil, :g4, nil, nil, :gs4, nil,
-        :a4, :f5, nil, :f5, :a4, nil, nil, nil,
-        :b4, :f5, nil, :f5]
-M_E4 = [:f5, :e5, :d5]
-M_E5 = [:g5, :e5, nil, :e5, :c5, nil, nil, nil]
+M_E0 = [:e5, :d5, :b4, :a4, :b4, :d5, :e5, nil,
+        :fs5, :e5, :d5, :b4, :e5, nil, nil, nil]
+M_E1 = [:b4, :d5, :e5,
+        :fs5, :e5, :d5]
+M_E2 = [:b4, :a4, :g4, :a4, :b4, :e5, nil, nil]
+M_E3 = [:e5, :d5, :b4, :a4, :b4, :d5, :e5, nil,
+        :fs5, :e5, :d5, :b4, :e5, nil, nil, nil,
+        :b4, :d5, :e5, nil]
+M_E4 = [:fs5, :e5, :d5]
+M_E5 = [:b4, :d5, :e5, nil, :b4, nil, nil, nil]
 NOTES_PB_E0 = 4
 NOTES_PB_E1 = 3
 NOTES_PB_E2 = 4
@@ -161,10 +161,12 @@ def f_drum
   with_synth :fm do
     2.times do
       sleep 2
+      i = 0
       (((BEATS_BCD >> 1) - 2) << 1).times do
         sample HARD_DRUM, pan: -0.3
         sleep 0.25
-        play :e2, release: 0.2, pan: -0.2
+        play [:e2, :b1][i % 2], release: 0.2, pan: -0.2
+        i += 1
         sample :elec_cymbal, rate: 12, amp: 0.7, pan: -0.5
         sleep 0.25
       end

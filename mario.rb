@@ -50,9 +50,11 @@ end
 
 live_loop :n_ry do
   sync RUN_N_RY
-  play_intro
-  [R_B, R_C, R_D].each do |r|
-    inter_play_sns r
+  with_fx FX_REVERB, room: 0.8 do
+    play_intro
+    [R_B, R_C, R_D].each do |r|
+      inter_play_sns r
+    end
   end
 end
 
@@ -65,7 +67,9 @@ end
 
 live_loop :n_tail do
   sync RUN_N_TAIL
-  inter_play_sns R_E
+  with_fx FX_REVERB, room: 0.8 do
+    inter_play_sns R_E
+  end
 end
 
 live_loop :hum_chime do
