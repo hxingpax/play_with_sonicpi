@@ -31,3 +31,14 @@
 2. 若需独立文件：`mario.rb`/`req.rb` 是否要恢复为 Mario 原版（回滚 `5bae823` 的音符改动），让 Mario 与 Zelda 两套并存？
 3. 独立 `zelda.rb` 是否复用 `req.rb` 的公共常量（HARD_DRUM、RUN_* 等），还是自带一份 Zelda 专用数据？
 
+
+<!-- dlion:proposal-review ts=2026-08-02T07:59:29.338730Z -->
+>> DlionProposal.md
+
+怎么
+
+> `<silence>`
+
+>> DlionProposal.md L23 「接受现状 - 不再改代码；`mario.rb`+`req.rb` 已为 Zelda 主题（但文件名仍为 mario，且 Mario 原版已被覆盖）」
+
+✅ 采纳选项：接受现状 - 不再改代码；`mario.rb`+`req.rb` 已为 Zelda 主题（但文件名仍为 mario，且 Mario 原版已被覆盖）
